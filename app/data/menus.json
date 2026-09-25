@@ -5,379 +5,290 @@
       "ingredients": ["rape", "col lombarda"]
     },
     {
-      "title": "Pescada á prancha con coles de bruselas e ensalada",
-      "ingredients": ["pescada", "coles de bruselas", "ensalada"]
+      "title": "Pescada á prancha con brécol",
+      "ingredients": ["pescada", "brécol"]
     },
     {
-      "title": "Salmón á prancha con espárrajos verdes",
-      "ingredients": ["salmón", "espárrajos"]
+      "title": "Salmón á prancha con arroz integral de verduras",
+      "ingredients": ["salmón", "arroz integral", "calabacín"]
     },
     {
-      "title": "Xarrete cosido con verdura de col",
-      "ingredients": ["xarrete", "col lombarda"]
+      "title": "Zancos de polo / pavo con ensalada",
+      "ingredients": ["zancos polo / pavo", "ensalada", "tomates"]
     },
     {
       "title": "Luras á prancha con calabasín á prancha e salsa de iogur",
-      "ingredients": ["luras", "calabasín", "prixel", "iogur"]
+      "ingredients": ["luras", "calabasín", "prixel", "iogur natural"]
     },
     {
       "title": "Peixe branco á prancha con tomate á prancha",
       "ingredients": ["peixe branco", "tomate"]
     },
     {
-      "title": "Salmón á prancha con ensalada",
-      "ingredients": ["salmón", "ensalada"]
+      "title": "Xurelos ao forno con ensalada",
+      "ingredients": ["xurelos", "ensalada"]
     },
     {
-      "title": "Peituja de polo á prancha con jaspacho e espárrajos verdes á prancha",
-      "ingredients": ["polo", "tomate", "cojombro", "allo", "espárrajos"]
+      "title": "Peituja de polo rebosada e ensalada",
+      "ingredients": ["polo", "ensalada", "tomates"]
     },
     {
       "title": "Lubina e boniato ao forno",
       "ingredients": ["lubina", "boniato"]
     },
     {
-      "title": "Peituja de polo á prancha con calabasín",
+      "title": "Peituja de polo e calabasín á prancha",
       "ingredients": ["polo", "calabasín"]
     },
     {
-      "title": "Lombo á prancha con ensalada e sebola",
-      "ingredients": ["lombo", "ensalada", "sebola"]
+      "title": "Tofu á prancha con ensalada de quinoa",
+      "ingredients": ["tofu", "quinoa", "tomate", "queixo feta"]
     },
     {
-      "title": "Peixe asul á prancha ou frito con ensalada de jaravansos",
-      "ingredients": ["peixe asul", "ensalada", "jaravansos"]
+      "title": "Peixe con ensalada de jarbansos crujientes",
+      "ingredients": ["peixe", "ensalada", "jarbansos", "tomate", "aguacate"]
     },
     {
       "title": "Chuleta á prancha con ensalada e olivas",
       "ingredients": ["chuleta", "ensalada", "olivas"]
     },
     {
-      "title": "Rodaballo á prancha con espárrajos verdes",
-      "ingredients": ["rodaballo", "espárrajos"]
+      "title": "Seitán con calabasín á prancha e salsa de iogur",
+      "ingredients": ["seitán", "calabasín"]
     },
     {
-      "title": "Luras á prancha con leituja",
-      "ingredients": ["luras", "leituja"]
+      "title": "Luras jisadas con ensalada",
+      "ingredients": ["luras", "leituja", "tomate", "aceitunas"]
     },
     {
       "title": "Peituja de polo á prancha con coliflor ao forno",
-      "ingredients": ["polo", "coliflor", "mosarella"]
+      "ingredients": ["polo", "coliflor", "mozarella"]
     },
     {
-      "title": "Dourada ao forno con brócoli",
-      "ingredients": ["dourada", "brócoli"]
+      "title": "Peixe ao forno con brécol",
+      "ingredients": ["peixe", "brécol"]
     },
     {
-      "title": "Peituja de polo á prancha con espárrajos verdes",
-      "ingredients": ["polo", "espárrajos"]
+      "title": "Filetes de porco á prancha con ensalada",
+      "ingredients": ["filetes de porco", "ensalada", "tomates", "aguacates"]
     },
     {
-      "title": "Polo ao forno con espárrajos verdes",
-      "ingredients": ["polo", "espárrajos"]
+      "title": "Polo ao forno con setas salteadas",
+      "ingredients": ["polo", "setas"]
     },
     {
-      "title": "Luras á prancha con tomate á prancha",
-      "ingredients": ["luras", "tomate"]
+      "title": "Seitán con tomate á prancha",
+      "ingredients": ["seitán", "tomate"]
     },
     {
-      "title": "Pescada con sopa de verduras",
-      "ingredients": ["pescada", "senoura", "porro", "apio"]
+      "title": "Pescada con crema de verduras",
+      "ingredients": ["pescada", "calabasín", "pataca", "porro", "senoura"]
     },
     {
-      "title": "Dourada ao forno con tomate á prancha con ourejo",
-      "ingredients": ["dourada", "tomate", "ourejo"]
+      "title": "Albóndigas de pavo con presentación griega",
+      "ingredients": [
+        "albóndigas de pavo",
+        "pepino",
+        "iogur griego",
+        "sebola",
+        "prixel",
+        "queixo feta"
+      ]
     },
     {
-      "title": "Tofu á prancha con ensalada de col lombarda e máis cousas",
-      "ingredients": ["tofu", "col lombarda", "masá", "laranxa", "ovo"]
+      "title": "Tofu á plancha con ensalada de quinoa e jarbansos crujientes",
+      "ingredients": ["tofu", "quinoa", "jarbansos", "mazá", "tomates"]
     },
     {
-      "title": "Peixe branco á prancha con coliflor rebosada e salsa de iogur",
-      "ingredients": ["peixe branco", "coliflor", "iogur", "prixel"]
-    },
-    {
-      "title": "Bacallau con seboliño e espárrajos verdes á prancha",
-      "ingredients": ["bacallau", "seboliño", "espárrajos"]
-    },
-    {
-      "title": "Peixe branco frito ou á prancha con ensalada con sebola",
-      "ingredients": ["peixe branco", "ensalada", "sebola"]
+      "title": "Peixe e coliflor gratinada",
+      "ingredients": ["peixe", "coliflor", "mozarella"]
     },
     {
       "title": "Polo e boniato ao forno",
       "ingredients": ["polo", "boniato"]
     },
     {
-      "title": "Rape con col lombarda",
-      "ingredients": ["rape", "col lombarda"]
+      "title": "Luras e boniato jisados",
+      "ingredients": ["luras", "boniato"]
     },
     {
-      "title": "Peixe asul á prancha ou frito con espárrajos á prancha",
-      "ingredients": ["peixe asul", "espárrajos"]
-    },
-    {
-      "title": "Luras á prancha ou jisadas con espárrajos verdes á prancha",
-      "ingredients": ["luras", "espárrajos"]
-    },
-    {
-      "title": "Peituja de polo á prancha con cojomelos ao ajillo",
-      "ingredients": ["polo", "cojomelos", "allo"]
+      "title": "Peituja de polo á prancha con funjos ao ajillo",
+      "ingredients": ["polo", "funjos", "allo"]
     },
     {
       "title": "Polo á prancha con pisto de verduras",
-      "ingredients": [
-        "polo",
-        "calabasín",
-        "pataca",
-        "berenxena",
-        "tomate",
-        "ovos"
-      ]
+      "ingredients": ["polo", "calabasín", "pataca", "berenjena", "tomate"]
     },
     {
-      "title": "Pescada á prancha con tomate á prancha",
-      "ingredients": ["pescada", "tomate"]
-    },
-    {
-      "title": "Polo ao forno con ensalada de quinoa",
-      "ingredients": ["polo", "quinoa", "tomate", "calabasín"]
-    },
-    {
-      "title": "Peixe asul á prancha ou frito con calabasín á prancha",
+      "title": "Peixe con calabasín á prancha",
       "ingredients": ["peixe asul", "calabasín"]
     },
     {
-      "title": "Albóndigas con verduras á prancha",
-      "ingredients": [
-        "carne picada",
-        "prixel",
-        "calabasín",
-        "boniato",
-        "coles de bruselas"
-      ]
+      "title": "Albóndigas de berenxena con ensalada de quinoa",
+      "ingredients": ["berenxena", "prixel", "quinoa", "tomate", "millo"]
     },
     {
       "title": "Lubina ao forno con ensalada",
       "ingredients": ["lubina", "ensalada"]
     },
     {
-      "title": "Salmón á prancha e arroz de coliflor con verduras",
-      "ingredients": ["salmón", "coliflor", "calabasín", "espárrajos"]
+      "title": "Salmón á prancha e ensalada",
+      "ingredients": ["salmón", "ensalada", "tomates"]
     },
     {
-      "title": "Rape cosido con espárrajos verdes á prancha",
-      "ingredients": ["rape", "espárrajos"]
-    },
-    {
-      "title": "Lubina ao forno con ensalada de millo miúdo",
-      "ingredients": [
-        "lubina",
-        "millo miúdo",
-        "tomate",
-        "ajuacate",
-        "canónijos"
-      ]
+      "title": "Lubina ao forno con ensalada de quinoa",
+      "ingredients": ["lubina", "quinoa", "tomate", "brotes verdes"]
     },
     {
       "title": "Chuleta e tomate á prancha",
       "ingredients": ["chuleta", "tomate"]
     },
     {
-      "title": "Polo ao forno con sopa de verduras",
-      "ingredients": ["polo", "senoura", "porro", "apio"]
+      "title": "Polo ao forno con crema de verduras",
+      "ingredients": ["polo", "calabasín", "senoura", "porro"]
     },
     {
-      "title": "Jiso de fabas con cojomelos e luras",
-      "ingredients": ["fabas", "cojomelos", "luras"]
+      "title": "Guiso de xudías con setas e luras",
+      "ingredients": ["xudías", "setas", "luras"]
     },
     {
-      "title": "Polo ao forno con col lombarda",
-      "ingredients": ["polo", "col lombarda"]
+      "title": "Chocos jisados con berenjena e sebola",
+      "ingredients": ["chocos", "berenjena", "sebola"]
     },
     {
-      "title": "Chocos jisados con berenxena e sebola",
-      "ingredients": ["chocos", "berenxena", "sebola"]
-    },
-    {
-      "title": "Peituja de polo rebosada con coliflor jratinada",
-      "ingredients": ["polo", "coliflor", "mosarella"]
-    },
-    {
-      "title": "Albóndijas de salmón con calabasín á prancha",
-      "ingredients": ["salmón", "prixel", "calabasín"]
-    },
-    {
-      "title": "Hamburjesa de lentellas e senoura con boniato ao forno e salsa de iogur",
-      "ingredients": ["lentellas", "senoura", "boniato", "iogur", "alfábeja"]
-    },
-    {
-      "title": "Tofu á prancha con ensalada de jaravansos tostados e anchoas",
-      "ingredients": [
-        "tofu",
-        "jaravansos",
-        "anchoas",
-        "calabasín",
-        "tomate",
-        "iogur",
-        "alfábeja"
-      ]
-    },
-    {
-      "title": "Tofu á prancha con ensalada de trijo sarraseno",
-      "ingredients": [
-        "tofu",
-        "trijo sarraseno",
-        "tomate",
-        "ajuacate",
-        "boniato"
-      ]
+      "title": "Albóndigas de soja texturizada e verduras",
+      "ingredients": ["calabacín", "setas", "soja texturizada"]
     }
   ],
   "cenas": [
     {
       "title": "Brócoli con xamón e allo",
-      "ingredients": ["brócoli", "xamón", "allo"]
+      "ingredients": ["brócoli", "xamón serrano", "allo"]
     },
     {
-      "title": "Tortilla de calabasín e mexillóns",
-      "ingredients": ["ovos", "calabasín", "mexillóns"]
+      "title": "Tortilla de porros e mexillóns",
+      "ingredients": ["ovos", "porros", "mexillóns"]
     },
     {
-      "title": "Tortilla de coliflor rechea de quexio e xamón",
-      "ingredients": ["ovos", "coliflor", "queixo", "xamón"]
+      "title": "Tortilla de calabasín rechea de quexio e xamón",
+      "ingredients": ["ovos", "calabasín", "queixo", "xamón"]
     },
     {
-      "title": "Sopa de verduras",
-      "ingredients": ["porro", "senoura", "apio", "ovos"]
+      "title": "Crema de verduras e patajillóns",
+      "ingredients": ["calabasín", "pataca", "senoura", "porro", "patajillóns"]
     },
     {
       "title": "Ensalada de calabasín e xamón serrano",
       "ingredients": [
         "calabasín",
         "xamón serrano",
-        "mosarella",
-        "alfábeja",
+        "mozarella para cortar",
+        "albahaca",
         "froitos secos"
       ]
     },
     {
-      "title": "Brócoli e ovos cosidos",
-      "ingredients": ["brócoli", "ovos"]
+      "title": "Brécol e ovos cosidos",
+      "ingredients": ["brécol", "ovos"]
     },
     {
-      "title": "Tortilla fransesa e patajillóns",
-      "ingredients": ["ovos", "patajillóns"]
+      "title": "Tortilla fransesa e jaspacho",
+      "ingredients": ["ovos", "tomate", "pepino"]
     },
     {
-      "title": "Jaspacho e tortilla fransesa",
-      "ingredients": ["tomate", "cojombro", "allo", "ovos"]
+      "title": "Mexillóns e hummus con verduras",
+      "ingredients": ["mexillóns", "hummus", "senoura", "pepino"]
     },
     {
-      "title": "Mexillóns con tomate á prancha",
-      "ingredients": ["mexillóns", "tomate"]
+      "title": "Xudías con ovo e patacas cosidas e patajillóns",
+      "ingredients": ["xudías", "ovo", "patacas", "sebola", "patajillóns"]
     },
     {
-      "title": "Tortilla fransesa con froita de tempada",
-      "ingredients": ["ovos", "froita"]
+      "title": "Tortilla fransesa rechea",
+      "ingredients": ["ovos", "xamón cosido", "mozarella"]
     },
     {
-      "title": "Ovos cosidos e tomate á prancha",
-      "ingredients": ["ovos", "tomate"]
+      "title": "Espárrajos, ovos e bonito",
+      "ingredients": ["espárrajos", "ovos", "bonito", "sebola"]
     },
     {
-      "title": "Queixo con pavo e froita de tempada",
-      "ingredients": ["queixo", "pavo", "froita"]
+      "title": "Ajuacate, tomate, bonito e espárragos",
+      "ingredients": ["ajuacate", "tomate", "bonito", "espárragos", "sebola"]
     },
     {
-      "title": "Mexillóns con porros ao forno",
-      "ingredients": ["mexillóns", "porros"]
-    },
-    {
-      "title": "Tortilla fransesa con xamón",
-      "ingredients": ["ovos", "xamón"]
-    },
-    {
-      "title": "Espárrajos, ovo, olivas e iogur",
-      "ingredients": ["espárrajos", "ovos", "olivas", "iogur"]
-    },
-    {
-      "title": "Ajuacate, tomate e bonito",
-      "ingredients": ["ajuacate", "tomate", "bonito"]
-    },
-    {
-      "title": "Cojomelos con camaróns ao ajillo",
-      "ingredients": ["cojomelos", "camaróns", "allo"]
-    },
-    {
-      "title": "Ensalada de ajuacate con espárrajos e camaróns",
-      "ingredients": ["ajuacate", "espárrajos", "camaróns"]
-    },
-    {
-      "title": "Tortilla fransesa e bonito",
-      "ingredients": ["ovos", "bonito"]
+      "title": "Quinoa con camaróns ao ajillo",
+      "ingredients": ["quinoa", "camaróns", "allo"]
     },
     {
       "title": "Brócoli con ovo cosido",
       "ingredients": ["brócoli", "ovos"]
     },
     {
-      "title": "Tomate ao forno recheo de bonito",
-      "ingredients": ["tomate", "bonito", "mosarella"]
-    },
-    {
-      "title": "Salteado de ovos, cojomelos e camaróns",
-      "ingredients": ["ovos", "cojomelos", "camaróns"]
+      "title": "Salteado de ovos, champiñóns e camaróns",
+      "ingredients": ["ovos", "champiñóns", "camaróns"]
     },
     {
       "title": "Tortilla fransesa e masá asada",
-      "ingredients": ["ovos", "masá"]
+      "ingredients": ["ovos", "queixo", "masá para asar"]
     },
     {
       "title": "Brócoli con camaróns e allo",
       "ingredients": ["brócoli", "camaróns", "allo"]
     },
     {
-      "title": "Mexillóns con espárrajos verdes á prancha",
-      "ingredients": ["mexillóns", "espárrajos"]
-    },
-    {
-      "title": "Tomate con ovo e bonito",
-      "ingredients": ["tomate", "ovos", "bonito"]
+      "title": "Jaspacho con ovo e bonito",
+      "ingredients": ["tomate", "pepino", "ovos", "bonito", "sebola"]
     },
     {
       "title": "Fabas salteadas con xamón e ovo poché",
-      "ingredients": ["fabas", "tacos de xamón", "ovos"]
+      "ingredients": ["fabas", "taquitos de xamón", "ovos"]
     },
     {
-      "title": "Crema de verduras con xamón serrano e ovo cosido picado por riba",
-      "ingredients": ["calabasín", "senoura", "xamón serrano", "ovos"]
+      "title": "Crema de verduras con topping crujiente de xamón serrano e ovo cocido",
+      "ingredients": ["calabacín", "senoura", "xamón serrano", "ovos"]
     },
     {
-      "title": "Rolos de xamón á prancha recheos de verduras",
-      "ingredients": ["xamón cosido", "calabasín", "brócoli", "tomate"]
+      "title": "Brécol con ovos cosidos e patajillóns",
+      "ingredients": ["brécol", "ovos", "patajillóns", "sebola"]
     },
     {
-      "title": "Patacas recheas",
-      "ingredients": ["patacas", "atún", "mosarella"]
+      "title": "Xudías con bonito",
+      "ingredients": ["xudías", "ovos cosidos", "bonito", "sebola"]
     },
     {
-      "title": "Libriños rebosados de calabasín recheos de xamón e queixo con tomate á prancha",
-      "ingredients": ["calabasín", "xamón cosido", "queixo", "tomate"]
+      "title": "Tortilla de calabasín e latas",
+      "ingredients": ["ovos", "calabasín", "latas"]
     },
     {
-      "title": "Tacos integrais de soia texturisada",
+      "title": "Crema de verduras con topping de xamón serrano e ovo",
       "ingredients": [
-        "tacos",
-        "soia texturisada",
-        "ajuacate",
-        "tomate",
-        "silantro"
+        "calabasín",
+        "pataca",
+        "porro",
+        "apio",
+        "senoura",
+        "xamón serrano",
+        "ovos"
       ]
     },
     {
-      "title": "Endivias con polo desmechado",
-      "ingredients": ["endivias", "polo", "tomate", "boniato"]
+      "title": "Poke",
+      "ingredients": [
+        "atún",
+        "edamame",
+        "vasito de arroz",
+        "pepino",
+        "ovo cosido (para a salsa)"
+      ]
+    },
+    {
+      "title": "Boniato asado con tiras de polo",
+      "ingredients": [
+        "boniato",
+        "peituja de polo",
+        "brotes verdes",
+        "queixo feta"
+      ]
     }
   ]
 }
